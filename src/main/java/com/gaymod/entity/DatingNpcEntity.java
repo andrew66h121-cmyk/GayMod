@@ -43,7 +43,7 @@ public abstract class DatingNpcEntity extends Mob {
         trust = Math.min(100, trust + amount);
     }
 
-    public String getName() { return name; }
+    public String getNpcName() { return name; }
     public int getAffection() { return affection; }
     public boolean isDating() { return isDating; }
     public void setDating(boolean dating) { this.isDating = dating; }

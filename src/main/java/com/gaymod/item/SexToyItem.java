@@ -26,15 +26,15 @@ public class SexToyItem extends Item {
                 case "plug" -> {
                     npc.increaseAffection(8);
                     npc.increaseTrust(5);
-                    player.displayClientMessage(net.minecraft.network.chat.Component.literal(npc.getName() + " reacciona al plug..."), true);
+                    player.displayClientMessage(net.minecraft.network.chat.Component.literal(npc.getNpcName() + " reacciona al plug..."), true);
                 }
                 case "dildo" -> {
                     npc.increaseAffection(10);
-                    player.displayClientMessage(net.minecraft.network.chat.Component.literal("Usas el dildo con " + npc.getName()), true);
+                    player.displayClientMessage(net.minecraft.network.chat.Component.literal("Usas el dildo con " + npc.getNpcName()), true);
                 }
                 case "condom" -> {
                     npc.increaseTrust(12);
-                    player.displayClientMessage(net.minecraft.network.chat.Component.literal(npc.getName() + " se siente más seguro."), true);
+                    player.displayClientMessage(net.minecraft.network.chat.Component.literal(npc.getNpcName() + " se siente más seguro."), true);
                 }
                 case "masturbator" -> {
                     npc.increaseAffection(6);
