@@ -4,25 +4,17 @@ license="All Rights Reserved"
 
 [[mods]]
 modId="gaymod"
-version="${file.jarVersion}"
+version="1.0.0"
 displayName="GayMod"
-authors="Andrew"
+authors="andrew66h121-cmyk"
 description='''
-Mod gay para Minecraft: cuerpos masculinos intercambiables, cock size variable,
-físicas para pene y culo, y sistema de gym. Requiere GeckoLib.
+Gay Minecraft mod with male bodies, gym, dating and Man Scale.
 '''
 
 [[dependencies.gaymod]]
 modId="neoforge"
 type="required"
 versionRange="[21.1,)"
-ordering="NONE"
-side="BOTH"
-
-[[dependencies.gaymod]]
-modId="minecraft"
-type="required"
-versionRange="[1.21.1,1.22)"
 ordering="NONE"
 side="BOTH"
 

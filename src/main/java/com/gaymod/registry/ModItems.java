@@ -3,6 +3,7 @@ package com.gaymod.registry;
 import com.gaymod.GayMod;
 import com.gaymod.item.SexToyItem;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.SpawnEggItem;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
@@ -24,4 +25,12 @@ public class ModItems {
 
     public static final DeferredHolder<Item, SexToyItem> LUBE =
             ITEMS.register("lube", () -> new SexToyItem(new Item.Properties(), "lube"));
+
+    public static final DeferredHolder<Item, SpawnEggItem> MALE_NPC_SPAWN_EGG =
+            ITEMS.register("male_npc_spawn_egg", () -> new SpawnEggItem(
+                    ModEntities.MALE_NPC.get(),
+                    0x3D5A80,
+                    0x98C1D9,
+                    new Item.Properties()
+            ));
 }

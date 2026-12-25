@@ -18,7 +18,6 @@ public class GayMod {
         ModItems.ITEMS.register(modEventBus);
         ModCreativeTabs.CREATIVE_TABS.register(modEventBus);
 
-        // Solo registramos el listener de comandos, no la clase entera
         NeoForge.EVENT_BUS.addListener(this::onRegisterCommands);
     }
 
