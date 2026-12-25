@@ -1,12 +1,11 @@
 package com.gaymod;
 
 import com.gaymod.command.ManScaleCommands;
+import com.gaymod.registry.ModCreativeTabs;
 import com.gaymod.registry.ModEntities;
 import com.gaymod.registry.ModItems;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
-import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
-import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.event.RegisterCommandsEvent;
 
@@ -17,16 +16,11 @@ public class GayMod {
     public GayMod(IEventBus modEventBus) {
         ModEntities.ENTITIES.register(modEventBus);
         ModItems.ITEMS.register(modEventBus);
+        ModCreativeTabs.CREATIVE_TABS.register(modEventBus);
 
-        modEventBus.addListener(this::commonSetup);
-        modEventBus.addListener(this::clientSetup);
-        NeoForge.EVENT_BUS.register(this);
+        // Solo registramos el listener de comandos, no la clase entera
         NeoForge.EVENT_BUS.addListener(this::onRegisterCommands);
     }
-
-    private void commonSetup(final FMLCommonSetupEvent event) {}
-
-    private void clientSetup(final FMLClientSetupEvent event) {}
 
     private void onRegisterCommands(RegisterCommandsEvent event) {
         ManScaleCommands.register(event.getDispatcher());
